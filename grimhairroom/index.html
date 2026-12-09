@@ -76,11 +76,11 @@ header{
 }
 .head-in{display:flex;align-items:center;justify-content:space-between;gap:18px;height:68px}
 .brand{display:flex;align-items:center;gap:10px}
-.brand img{height:34px;width:auto}
+.brand img{height:32px;width:auto}
 .brand span{font-family:var(--serif);font-size:17px;font-weight:600;letter-spacing:.02em}
 nav.main{display:flex;align-items:center;gap:26px}
-nav.main a{font-size:14.5px;color:var(--espresso-soft);letter-spacing:.01em}
-nav.main a:hover{color:var(--gold-deep)}
+nav.main a:not(.btn){font-size:14.5px;color:var(--espresso-soft);letter-spacing:.01em}
+nav.main a:not(.btn):hover{color:var(--gold-deep)}
 .btn{
   display:inline-flex;align-items:center;justify-content:center;gap:8px;
   padding:12px 22px;border-radius:999px;font-size:14.5px;font-weight:500;
@@ -92,7 +92,7 @@ nav.main a:hover{color:var(--gold-deep)}
 .btn-line:hover{border-color:var(--espresso);background:var(--espresso);color:var(--ivory)}
 .btn-dark{background:var(--espresso);color:var(--ivory);border-color:var(--espresso)}
 .btn-dark:hover{background:#1E1712;border-color:#1E1712}
-@media (max-width:860px){nav.main a:not(.cta){display:none}}
+@media (max-width:860px){nav.main a:not(.btn){display:none}}
 @media (max-width:520px){.brand span{display:none}.head-in{height:60px}}
 
 /* ---------- hero ---------- */
@@ -124,7 +124,7 @@ nav.main a:hover{color:var(--gold-deep)}
   padding:34px 28px 30px;box-shadow:0 24px 60px -34px rgba(45,34,28,.55);
   max-width:330px;width:100%;display:flex;align-items:center;justify-content:center;
 }
-.hero-logo-card img{width:100%;max-width:230px}
+.hero-logo-card img{width:100%;max-width:190px}
 @media (max-width:860px){
   .hero{padding:40px 0 44px}
   .hero-in{grid-template-columns:1fr;gap:30px}
@@ -297,7 +297,7 @@ td.price-col small{display:block;font-size:12.5px;color:rgba(241,232,222,.55);le
 footer{background:#20180F;color:rgba(241,232,222,.72);padding:44px 0 38px;font-size:13.5px}
 .foot-top{display:flex;flex-wrap:wrap;gap:28px;justify-content:space-between;align-items:flex-start}
 .foot-brand{display:flex;align-items:center;gap:10px;color:var(--ivory)}
-.foot-brand img{height:30px;filter:brightness(0) invert(1) opacity(.92)}
+.foot-brand img{height:26px;filter:none}
 .foot-brand span{font-family:var(--serif);font-size:16px}
 .foot-links{display:flex;flex-wrap:wrap;gap:18px}
 .foot-links a{border-bottom:1px solid rgba(241,232,222,.3);padding-bottom:2px}
@@ -313,7 +313,7 @@ footer{background:#20180F;color:rgba(241,232,222,.72);padding:44px 0 38px;font-s
 <header>
   <div class="wrap head-in">
     <a class="brand" href="#top" aria-label="그림헤어룸 홈">
-      <img src="assets/grim-logo.png" alt="그림헤어룸 로고" width="40" height="54">
+      <img src="assets/grim-emblem.png" alt="그림헤어룸 엠블럼" width="26" height="43">
       <span>그림헤어룸</span>
     </a>
     <nav class="main" aria-label="주요 메뉴">
@@ -322,7 +322,7 @@ footer{background:#20180F;color:rgba(241,232,222,.72);padding:44px 0 38px;font-s
       <a href="#price">가격</a>
       <a href="#location">오시는 길</a>
       <a href="#faq">자주 묻는 질문</a>
-      <a class="btn btn-gold cta" href="https://m.place.naver.com/hairshop/2083588370/booking" target="_blank" rel="noopener">네이버 예약</a>
+      <a class="btn btn-gold" href="https://m.place.naver.com/hairshop/2083588370/booking" target="_blank" rel="noopener">네이버 예약</a>
     </nav>
   </div>
 </header>
@@ -353,7 +353,7 @@ footer{background:#20180F;color:rgba(241,232,222,.72);padding:44px 0 38px;font-s
     </div>
     <div class="hero-logo">
       <div class="hero-logo-card">
-        <img src="assets/grim-logo.png" alt="그림헤어룸 골드 아치 엠블럼 로고" width="230" height="308" loading="eager">
+        <img src="assets/grim-emblem.png" alt="그림헤어룸 골드 아치 엠블럼 로고" width="200" height="329" loading="eager">
       </div>
     </div>
   </div>
@@ -692,7 +692,7 @@ footer{background:#20180F;color:rgba(241,232,222,.72);padding:44px 0 38px;font-s
   <div class="wrap">
     <div class="foot-top">
       <a class="foot-brand" href="#top">
-        <img src="assets/grim-logo.png" alt="" width="30" height="40">
+        <img src="assets/grim-emblem.png" alt="" width="16" height="26">
         <span>그림헤어룸 · GRIM HAIR ROOM</span>
       </a>
       <nav class="foot-links" aria-label="채널 링크">
